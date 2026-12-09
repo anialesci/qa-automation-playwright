@@ -30,6 +30,8 @@ export default defineConfig({
      baseURL: 'https://www.saucedemo.com/',
      //saca captura solo si el test falla
      screenshot: 'only-on-failure',
+     // SauceDemo usa data-test (no data-testid) para getByTestId
+     testIdAttribute: 'data-test',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',

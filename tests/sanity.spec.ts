@@ -11,5 +11,3 @@ test('sanity test - la página principal carga correctamente', async ({ page }) 
 await expect(page.locator('#login-button')).toBeVisible();
 
 });
-
-
